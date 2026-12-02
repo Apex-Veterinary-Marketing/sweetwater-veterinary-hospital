@@ -1,0 +1,74 @@
+---
+// Blog post in the live Webflow template (hero with title/date/thumbnail, rich text, "Our Latest Stories").
+// Imported Webflow posts keep their rich text as HTML (bodyFormat: html); posts published later through
+// publish-from-issue are Markdown and render through Astro.
+import { render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getAllPosts, unlinkScheduledArticles } from "../../lib/data/blog";
+import { getSiteInfo } from "../../lib/data/site";
+import { webflowPages, prepare } from "../../lib/webflow";
+import { postTemplate, card, thumbUrl, wfPostDate } from "../../lib/webflowBlog";
+import { withTrackingPhone } from "../../lib/utils/phone";
+
+export async function getStaticPaths() {
+  const posts = await getAllPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const site = await getSiteInfo();
+const all = await getAllPosts();
+// Sweetwater: post pages have no related-posts list
+// full width, as live serves the original (a downscale rounds the height and shifts the aspect ratio)
+const thumb = await thumbUrl(post, Number.MAX_SAFE_INTEGER);
+
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const isHtml = post.data.bodyFormat === "html";
+const body = isHtml ? withTrackingPhone(await unlinkScheduledArticles(post.body ?? ""), site) : "";
+const { Content } = await render(post);
+
+const html = prepare(
+  postTemplate
+    .replaceAll("{{TITLE}}", esc(post.data.name))
+    .replace("{{DATE}}", wfPostDate(post))
+    .replace("{{AUTHOR}}", post.data.webflowAuthorHtml ?? "")
+    .replace('src="{{THUMB}}" class="blog-page-image"', thumb ? `src="${thumb}" class="blog-page-image"` : 'src="" class="blog-page-image w-dyn-bind-empty"'),
+  site,
+  Astro.url.pathname
+);
+const [rawBefore, after] = html.split("<!--WF:BODY-->");
+// Sweetwater: a post whose CMS body is blank renders an empty bind on live (.w-dyn-bind-empty), body = an HTML comment here
+const emptyBody = isHtml && !body.replace(/<!--[\s\S]*?-->/g, "").trim();
+const before = emptyBody ? rawBefore.replace('class="blog-page-rt w-richtext"', 'class="blog-page-rt w-dyn-bind-empty w-richtext"') : rawBefore;
+
+const schema = [
+  {
+    "@type": "BlogPosting",
+    "@id": "#article",
+    headline: post.data.name,
+    datePublished: post.data.pubDate.toISOString(),
+    ...(thumb ? { image: new URL(thumb, Astro.site).href } : {}),
+    author: { "@type": "Organization", name: post.data.authorName ?? site.practiceName },
+    publisher: { "@id": "#business" },
+    mainEntityOfPage: { "@id": "#webpage" },
+  },
+];
+---
+
+<BaseLayout
+  title={post.data.titleTag || post.data.name}
+  titleTemplate="full"
+  description={post.data.metaDescription}
+  ogImage={post.data.postThumbnail}
+  ogImageAlt={post.data.thumbnailAlt}
+  ogType="article"
+  wfPageId={webflowPages.__postSample?.pageId}
+  pageCss={webflowPages.__postSample?.pageCss}
+  schemaGraph={schema}
+  webPage={{ mainEntity: { "@id": "#article" } }}
+  breadcrumb={post.data.name}
+>
+  <Fragment set:html={before} />
+  {isHtml ? <Fragment set:html={body} /> : <Content />}
+  <Fragment set:html={after} />
+</BaseLayout>

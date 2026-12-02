@@ -63,4 +63,6 @@ export default defineConfig({
   // sitemap() lists every route; singleSitemap turns that into /sitemap.xml,
   // which robots.txt (src/pages/robots.txt.ts) points to.
   integrations: [sitemap(), singleSitemap],
+  // Sandbridge: Webflow 301s are added at launch (skeleton-launch-prep).
+  redirects: {},
 });

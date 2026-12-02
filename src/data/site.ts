@@ -20,6 +20,7 @@ export interface SiteInfo {
   // src/lib/utils/phone.ts, never by hand (check:links enforces one number).
   phoneNumber?: string;
   callTrackingNumber?: string; // e.g. "+18635914728" — dialed, never displayed
+  ownNumberAliases?: string[]; // last 10 digits of mistyped live tel: links that also mean the practice line
   email?: string;
   address?: string; // street line — see showStreetAddress
   addressLine2?: string; // "City, ST 00000"
@@ -80,32 +81,22 @@ export interface SiteInfo {
 // so components/pages have something real to render while the skeleton is
 // being built and reviewed.
 export const siteInfo: SiteInfo = {
-  practiceName: "[Practice Name]",
-  phoneNumber: "(000) 000-0000",
-  email: "hello@example.com",
-  address: "123 Main St",
-  addressLine2: "[City, ST 00000]",
-  bookingUrl: "/appointment-request",
-  bookingLabel: "Book Now",
-  cityState: "[City, ST]",
-  hours: "<p>Mon&ndash;Fri: 8am&ndash;6pm<br>Sat: 9am&ndash;1pm<br>Sun: Closed</p>",
-  // Exactly 160 characters — replace during client intake with real copy.
-  footerAbout:
-    "[Practice Name] provides compassionate, high-quality veterinary care for dogs, cats, and other companion animals throughout [City, ST] and the surrounding area.",
-  // Example values — replace during client intake. Kept non-empty (same
-  // reasoning as the other placeholder fields above) so ReputationWidget's
-  // "leave a public review" stage actually has links to render instead of
-  // silently filtering all three out.
-  googleReviewsLink: "https://g.page/r/example/review",
-  facebookReviewsLink: "https://www.facebook.com/example/reviews",
-  yelpReviewLink: "https://www.yelp.com/biz/example",
-  googleRating: 4.8, // example value — matches the real V2 export's placeholder rating
-  googleReviewCount: 120, // example value only, not sourced from anywhere real
-  url: "https://example.com", // REPLACE with the real domain before launch — see the field comment above
-  // Placeholder mark + wordmark (scripts/generate-logo-placeholders.mjs) —
-  // proves Header's crossfade renders end-to-end. REPLACE both with the
-  // client's real logo files before launch (same public/ paths, or update
-  // these to point at new ones).
-  logoWhite: "/logo-white.svg",
-  logoColor: "/logo-color.svg",
+  practiceName: "SweetWater Veterinary Hospital",
+  phoneNumber: "(770) 400-0146",
+  callTrackingNumber: "+17704000146", // live tel: links dial the shown number itself (the navbar "Call us" dials (470) 414-4933, kept as live)
+  email: "office@sweetwatervet.com",
+  address: "815 Weldon Road",
+  addressLine2: "Palmetto, GA 30268",
+  addressLocality: "Palmetto",
+  addressRegion: "GA",
+  postalCode: "30268",
+  cityState: "Palmetto, GA",
+  businessDescription: "Full-service and exotic animal veterinary hospital in Palmetto, GA: wellness, vaccinations, surgery, dentistry, diagnostics, TCVM and acupuncture.",
+  googleReviewsLink: "https://search.google.com/local/writereview?placeid=ChIJAcmEdT7D9IgRhoLDo7YCmNg",
+  googleWidgetId: "ChIJAcmEdT7D9IgRhoLDo7YCmNg",
+  url: "https://sweetwatervet.com",
+  logoColor: "/images/site/609b1979d5f9d109d31076b6_SweetWater-logo-white.svg",
+  logoWhite: "/images/site/609b1979d5f9d109d31076b6_SweetWater-logo-white.svg",
+  bookingUrl: "https://app.vello.idexx.com/book/6Ty0iiZYRgC5oV2_BqfcNQ",
+  bookingLabel: "Book Online",
 };

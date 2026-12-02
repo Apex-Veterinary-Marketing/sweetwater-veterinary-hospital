@@ -111,6 +111,14 @@ const blog = defineCollection({
       sources: z.array(z.object({ text: z.string(), url: z.string().url() })).default([]),
       featured: z.boolean().default(false),
       monthLabel: z.string().optional(), // legacy display override for the date
+      bodyFormat: z.enum(["markdown", "html"]).default("markdown"), // "html" = imported Webflow rich text, rendered as-is
+      webflowNoDate: z.boolean().optional(), // Pets4Life: live post has no Date -> empty date on the post + cards
+      webflowCreatedOn: z.string().optional(), // Webflow item "Created On" (imported posts only)
+      webflowMonth: z.string().optional(), // Dogs Applaws: Webflow "Month" field, shown as the post header date on live
+      webflowLastPublished: z.string().optional(), // Webflow item "Last Published" — the date the live post template shows
+      webflowThumbSrcset: z.string().optional(), // live post hero srcset (Webflow responsive variants), when the live page had one
+      webflowThumbSizes: z.string().optional(),
+      webflowAuthorHtml: z.string().optional(), // Holistic Dental: live post header author block (.author-wrapper + .meta-divider), varies per post
     }),
 });
 

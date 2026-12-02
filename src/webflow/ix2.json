@@ -1,0 +1,8101 @@
+{
+ "events": {
+  "e": {
+   "id": "e",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-75"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".gallery-grid-item",
+    "originalId": "54189c25-1ea7-4f2f-5a3a-932c8acb10cc",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".gallery-grid-item",
+     "originalId": "54189c25-1ea7-4f2f-5a3a-932c8acb10cc",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1610829335683
+  },
+  "e-2": {
+   "id": "e-2",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-2",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-64"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".gallery-grid-item",
+    "originalId": "54189c25-1ea7-4f2f-5a3a-932c8acb10cc",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".gallery-grid-item",
+     "originalId": "54189c25-1ea7-4f2f-5a3a-932c8acb10cc",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1610829335739
+  },
+  "e-3": {
+   "id": "e-3",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d81b9afbd9e",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d81b9afbd9e",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1610830202576
+  },
+  "e-4": {
+   "id": "e-4",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "PLUGIN_LOTTIE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "pluginLottie",
+     "autoStopEventId": "e-73"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".lottie-animation",
+    "originalId": "5d942baa-2a4f-2aea-c974-ab6178bc32fb",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".lottie-animation",
+     "originalId": "5d942baa-2a4f-2aea-c974-ab6178bc32fb",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": 0,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1610836382585
+  },
+  "e-5": {
+   "id": "e-5",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "MOUSE_SECOND_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "PLUGIN_LOTTIE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "pluginLottieReverse",
+     "autoStopEventId": "e-66"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".lottie-animation",
+    "originalId": "5d942baa-2a4f-2aea-c974-ab6178bc32fb",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".lottie-animation",
+     "originalId": "5d942baa-2a4f-2aea-c974-ab6178bc32fb",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": true,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": 0,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1610836382586
+  },
+  "e-6": {
+   "id": "e-6",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-4",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-7"
+    }
+   },
+   "mediaQueries": [
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".specials-restriction-button",
+    "originalId": "c0bbe969-5a63-9dce-9d64-e9bf4ef4d015",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".specials-restriction-button",
+     "originalId": "c0bbe969-5a63-9dce-9d64-e9bf4ef4d015",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611199351334
+  },
+  "e-7": {
+   "id": "e-7",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_SECOND_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-5",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-65"
+    }
+   },
+   "mediaQueries": [
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".specials-restriction-button",
+    "originalId": "c0bbe969-5a63-9dce-9d64-e9bf4ef4d015",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".specials-restriction-button",
+     "originalId": "c0bbe969-5a63-9dce-9d64-e9bf4ef4d015",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611199351335
+  },
+  "e-8": {
+   "id": "e-8",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-4",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-68"
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "selector": ".specials-restriction-button",
+    "originalId": "6871ad5c-05ff-1cd3-5cc7-4d408336fa08",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".specials-restriction-button",
+     "originalId": "6871ad5c-05ff-1cd3-5cc7-4d408336fa08",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611199559545
+  },
+  "e-9": {
+   "id": "e-9",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-5",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-8"
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "selector": ".specials-restriction-button",
+    "originalId": "6871ad5c-05ff-1cd3-5cc7-4d408336fa08",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".specials-restriction-button",
+     "originalId": "6871ad5c-05ff-1cd3-5cc7-4d408336fa08",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611199559545
+  },
+  "e-10": {
+   "id": "e-10",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInLeft",
+     "autoStopEventId": "e-74"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".slide-left-1",
+    "originalId": "607c4519fc3c8ddcd3afbdad|4abb2b57-4f31-f849-786c-b58295aa96c6",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".slide-left-1",
+     "originalId": "607c4519fc3c8ddcd3afbdad|4abb2b57-4f31-f849-786c-b58295aa96c6",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 200,
+    "direction": "LEFT",
+    "effectIn": true
+   },
+   "createdOn": 1611807811999
+  },
+  "e-12": {
+   "id": "e-12",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInLeft",
+     "autoStopEventId": "e-72"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".slide-left-2",
+    "originalId": "607c4519fc3c8ddcd3afbdad|5564a797-44cf-0162-db2b-f6055d138d89",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".slide-left-2",
+     "originalId": "607c4519fc3c8ddcd3afbdad|5564a797-44cf-0162-db2b-f6055d138d89",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 400,
+    "direction": "LEFT",
+    "effectIn": true
+   },
+   "createdOn": 1611807837744
+  },
+  "e-14": {
+   "id": "e-14",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInLeft",
+     "autoStopEventId": "e-15"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".slide-left-3",
+    "originalId": "607c4519fc3c8ddcd3afbdad|546deb82-b99a-786d-b869-0793601bcc5c",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".slide-left-3",
+     "originalId": "607c4519fc3c8ddcd3afbdad|546deb82-b99a-786d-b869-0793601bcc5c",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 600,
+    "direction": "LEFT",
+    "effectIn": true
+   },
+   "createdOn": 1611807855621
+  },
+  "e-16": {
+   "id": "e-16",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInRight",
+     "autoStopEventId": "e-17"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".slide-right-1",
+    "originalId": "607c4519fc3c8ddcd3afbdad|e1c622b8-43ff-accf-bc04-66698bed835a",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".slide-right-1",
+     "originalId": "607c4519fc3c8ddcd3afbdad|e1c622b8-43ff-accf-bc04-66698bed835a",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 200,
+    "direction": "RIGHT",
+    "effectIn": true
+   },
+   "createdOn": 1611807878743
+  },
+  "e-18": {
+   "id": "e-18",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInRight",
+     "autoStopEventId": "e-19"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".slide-right-2",
+    "originalId": "607c4519fc3c8ddcd3afbdad|f1e27518-6a17-4b0c-927b-602aacb02544",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".slide-right-2",
+     "originalId": "607c4519fc3c8ddcd3afbdad|f1e27518-6a17-4b0c-927b-602aacb02544",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 400,
+    "direction": "RIGHT",
+    "effectIn": true
+   },
+   "createdOn": 1611807895556
+  },
+  "e-20": {
+   "id": "e-20",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInRight",
+     "autoStopEventId": "e-21"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".slide-right-3",
+    "originalId": "607c4519fc3c8ddcd3afbdad|6fdf54b3-9369-4940-85a9-5609c5cd5ae9",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".slide-right-3",
+     "originalId": "607c4519fc3c8ddcd3afbdad|6fdf54b3-9369-4940-85a9-5609c5cd5ae9",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 600,
+    "direction": "RIGHT",
+    "effectIn": true
+   },
+   "createdOn": 1611807912193
+  },
+  "e-22": {
+   "id": "e-22",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInBottom",
+     "autoStopEventId": "e-23"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".bounce-up-1",
+    "originalId": "607c4519fc3c8ddcd3afbdad|af1913d1-c9b7-d449-c8db-aa0dac8a3953",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".bounce-up-1",
+     "originalId": "607c4519fc3c8ddcd3afbdad|af1913d1-c9b7-d449-c8db-aa0dac8a3953",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 200,
+    "direction": "BOTTOM",
+    "effectIn": true
+   },
+   "createdOn": 1611807995323
+  },
+  "e-24": {
+   "id": "e-24",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInBottom",
+     "autoStopEventId": "e-25"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".bounce-up-2",
+    "originalId": "607c4519fc3c8ddcd3afbdad|2bcb332f-4358-7af2-77a7-952980240f74",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".bounce-up-2",
+     "originalId": "607c4519fc3c8ddcd3afbdad|2bcb332f-4358-7af2-77a7-952980240f74",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 400,
+    "direction": "BOTTOM",
+    "effectIn": true
+   },
+   "createdOn": 1611808017842
+  },
+  "e-26": {
+   "id": "e-26",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInBottom",
+     "autoStopEventId": "e-27"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".bounce-up-3",
+    "originalId": "607c4519fc3c8ddcd3afbdad|405e17e6-5f38-dfa8-d575-5eaac751b72f",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".bounce-up-3",
+     "originalId": "607c4519fc3c8ddcd3afbdad|405e17e6-5f38-dfa8-d575-5eaac751b72f",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 600,
+    "direction": "BOTTOM",
+    "effectIn": true
+   },
+   "createdOn": 1611808035499
+  },
+  "e-28": {
+   "id": "e-28",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-6",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-35"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".service-box",
+    "originalId": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".service-box",
+     "originalId": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611808128185
+  },
+  "e-29": {
+   "id": "e-29",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-7",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-34"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".service-box",
+    "originalId": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".service-box",
+     "originalId": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611808128186
+  },
+  "e-30": {
+   "id": "e-30",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d0d5eafbdaf",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d0d5eafbdaf",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611808843779
+  },
+  "e-32": {
+   "id": "e-32",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d5ca3afbda5",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d5ca3afbda5",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611808891018
+  },
+  "e-33": {
+   "id": "e-33",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d3ce6afbda9",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d3ce6afbda9",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611808921772
+  },
+  "e-38": {
+   "id": "e-38",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "GROW_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "growIn",
+     "autoStopEventId": "e-39"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".section-title",
+    "originalId": "607c4519fc3c8d81b9afbd9e|e286e11a-0416-a157-0aa8-421ba11aadbd",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".section-title",
+     "originalId": "607c4519fc3c8d81b9afbd9e|e286e11a-0416-a157-0aa8-421ba11aadbd",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 10,
+    "scrollOffsetUnit": "%",
+    "delay": 100,
+    "direction": null,
+    "effectIn": true
+   },
+   "createdOn": 1611809703965
+  },
+  "e-40": {
+   "id": "e-40",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "FADE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "fadeIn",
+     "autoStopEventId": "e-41"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".page-header",
+    "originalId": "607c4519fc3c8d0d5eafbdaf|9c0a6bc0-c56d-e188-2fb6-3e9fc5584a74",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".page-header",
+     "originalId": "607c4519fc3c8d0d5eafbdaf|9c0a6bc0-c56d-e188-2fb6-3e9fc5584a74",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 100,
+    "direction": null,
+    "effectIn": true
+   },
+   "createdOn": 1611809838121
+  },
+  "e-42": {
+   "id": "e-42",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d2ed2afbdbc",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d2ed2afbdbc",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611876652498
+  },
+  "e-43": {
+   "id": "e-43",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d57bcafbdbb",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d57bcafbdbb",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611877179881
+  },
+  "e-44": {
+   "id": "e-44",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-12",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-45"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".faq-trigger",
+    "originalId": "607c4519fc3c8d3ce6afbda9|12888cc6-2af6-7948-26bb-c23c5edb4ed5",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".faq-trigger",
+     "originalId": "607c4519fc3c8d3ce6afbda9|12888cc6-2af6-7948-26bb-c23c5edb4ed5",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611879680328
+  },
+  "e-45": {
+   "id": "e-45",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_SECOND_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-13",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-110"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".faq-trigger",
+    "originalId": "607c4519fc3c8d3ce6afbda9|12888cc6-2af6-7948-26bb-c23c5edb4ed5",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".faq-trigger",
+     "originalId": "607c4519fc3c8d3ce6afbda9|12888cc6-2af6-7948-26bb-c23c5edb4ed5",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611879680329
+  },
+  "e-46": {
+   "id": "e-46",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d60b7afbdc2",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d60b7afbdc2",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611892953410
+  },
+  "e-47": {
+   "id": "e-47",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-6",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-90"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".service-box-link",
+    "originalId": "607c4519fc3c8d60b7afbdc2|Link Block 2",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".service-box-link",
+     "originalId": "607c4519fc3c8d60b7afbdc2|Link Block 2",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611893418393
+  },
+  "e-48": {
+   "id": "e-48",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-7",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-89"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".service-box-link",
+    "originalId": "607c4519fc3c8d60b7afbdc2|Link Block 2",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".service-box-link",
+     "originalId": "607c4519fc3c8d60b7afbdc2|Link Block 2",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": 0,
+    "direction": null,
+    "effectIn": true
+   },
+   "createdOn": 1611893418395
+  },
+  "e-49": {
+   "id": "e-49",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-36",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d3583afbda1",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d3583afbda1",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-36-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611894500936
+  },
+  "e-50": {
+   "id": "e-50",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-14",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-51"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".blog-item",
+    "originalId": "607c4519fc3c8d3583afbda1|9a8ccad7-5386-0a20-54f8-cd44157daecb",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".blog-item",
+     "originalId": "607c4519fc3c8d3583afbda1|9a8ccad7-5386-0a20-54f8-cd44157daecb",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611894944757
+  },
+  "e-51": {
+   "id": "e-51",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-15",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-50"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".blog-item",
+    "originalId": "607c4519fc3c8d3583afbda1|9a8ccad7-5386-0a20-54f8-cd44157daecb",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".blog-item",
+     "originalId": "607c4519fc3c8d3583afbda1|9a8ccad7-5386-0a20-54f8-cd44157daecb",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1611894944759
+  },
+  "e-52": {
+   "id": "e-52",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d6a71afbda7",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d6a71afbda7",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611895301486
+  },
+  "e-53": {
+   "id": "e-53",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d473fafbdb1",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d473fafbdb1",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611937389452
+  },
+  "e-54": {
+   "id": "e-54",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d634cafbdb2",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d634cafbdb2",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611953103027
+  },
+  "e-55": {
+   "id": "e-55",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d911eafbdb5",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d911eafbdb5",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611953673284
+  },
+  "e-56": {
+   "id": "e-56",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d4150afbda8",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d4150afbda8",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611954560603
+  },
+  "e-57": {
+   "id": "e-57",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d6566afbdb3",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d6566afbdb3",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1611957604354
+  },
+  "e-58": {
+   "id": "e-58",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d5c64afbdc3",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d5c64afbdc3",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1612191294650
+  },
+  "e-59": {
+   "id": "e-59",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d359eafbdb7",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d359eafbdb7",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1612197130496
+  },
+  "e-60": {
+   "id": "e-60",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-16",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-61"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".video-wrapper",
+    "originalId": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf65",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".video-wrapper",
+     "originalId": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf65",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613108509913
+  },
+  "e-62": {
+   "id": "e-62",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-17",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-63"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".video-arrow",
+    "originalId": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf66",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".video-arrow",
+     "originalId": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf66",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": true,
+    "playInReverse": false,
+    "scrollOffsetValue": 0,
+    "scrollOffsetUnit": "%",
+    "delay": 0,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613107806234
+  },
+  "e-64": {
+   "id": "e-64",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-19",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-75"
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "selector": ".rm-options-link-block",
+    "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b25",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".rm-options-link-block",
+     "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b25",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613712038635
+  },
+  "e-68": {
+   "id": "e-68",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-23",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-71"
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "selector": ".rm-social-link-block",
+    "originalId": "602f37243e54e04682152db1|c0d74a23-29e4-9518-e984-e39fc2bda2ce",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".rm-social-link-block",
+     "originalId": "602f37243e54e04682152db1|c0d74a23-29e4-9518-e984-e39fc2bda2ce",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613715252292
+  },
+  "e-69": {
+   "id": "e-69",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-18",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-66"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".close",
+    "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b19",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".close",
+     "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b19",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613712784952
+  },
+  "e-71": {
+   "id": "e-71",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-24",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-68"
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "selector": ".rm-social-link-block",
+    "originalId": "602f37243e54e04682152db1|c0d74a23-29e4-9518-e984-e39fc2bda2ce",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".rm-social-link-block",
+     "originalId": "602f37243e54e04682152db1|c0d74a23-29e4-9518-e984-e39fc2bda2ce",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613715252292
+  },
+  "e-72": {
+   "id": "e-72",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-22",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-67"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".rm-options-link-block.dislike",
+    "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b2d",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".rm-options-link-block.dislike",
+     "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b2d",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613719156503
+  },
+  "e-74": {
+   "id": "e-74",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-21",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-70"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".rm-options-link-block.like",
+    "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b25",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".rm-options-link-block.like",
+     "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b25",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613715478388
+  },
+  "e-75": {
+   "id": "e-75",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-20",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-64"
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "selector": ".rm-options-link-block",
+    "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b25",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".rm-options-link-block",
+     "originalId": "14fe05f7-29cb-306c-ca5a-64d13e717b25",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1613712038663
+  },
+  "e-76": {
+   "id": "e-76",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8dc206afbdba",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8dc206afbdba",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1616852199684
+  },
+  "e-78": {
+   "id": "e-78",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "607c4519fc3c8dcf4eafbdab",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8dcf4eafbdab",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1616901118361
+  },
+  "e-84": {
+   "id": "e-84",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8da9faafbdb4",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8da9faafbdb4",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1617114331717
+  },
+  "e-89": {
+   "id": "e-89",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-28",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-90"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".close-modal",
+    "originalId": "58f89ffe-6d8d-cdb6-82d9-c5c28d91d33b",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".close-modal",
+     "originalId": "58f89ffe-6d8d-cdb6-82d9-c5c28d91d33b",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1612936372517
+  },
+  "e-95": {
+   "id": "e-95",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-27",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-96"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".open-modal-covid",
+    "originalId": "607c4519fc3c8d81b9afbd9e|47bb6369-da4b-2aeb-d079-cc5cfef1240a",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".open-modal-covid",
+     "originalId": "607c4519fc3c8d81b9afbd9e|47bb6369-da4b-2aeb-d079-cc5cfef1240a",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1617335955492
+  },
+  "e-99": {
+   "id": "e-99",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607c4519fc3c8d302dafbda3",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8d302dafbda3",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1617336914768
+  },
+  "e-100": {
+   "id": "e-100",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-29",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-101"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".gallery-image-box",
+    "originalId": "607c4519fc3c8d302dafbda3|1246685d-25e4-6315-c211-0f2284d17e96",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".gallery-image-box",
+     "originalId": "607c4519fc3c8d302dafbda3|1246685d-25e4-6315-c211-0f2284d17e96",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1596601963963
+  },
+  "e-101": {
+   "id": "e-101",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-30",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-100"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".gallery-image-box",
+    "originalId": "607c4519fc3c8d302dafbda3|1246685d-25e4-6315-c211-0f2284d17e96",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".gallery-image-box",
+     "originalId": "607c4519fc3c8d302dafbda3|1246685d-25e4-6315-c211-0f2284d17e96",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1596601963966
+  },
+  "e-102": {
+   "id": "e-102",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-31",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-103"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".bio-trigger",
+    "originalId": "607c4519fc3c8d0d5eafbdaf|203503b6-3e8a-04d2-cdec-edf3c7b5ac8e",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".bio-trigger",
+     "originalId": "607c4519fc3c8d0d5eafbdaf|203503b6-3e8a-04d2-cdec-edf3c7b5ac8e",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1617469425408
+  },
+  "e-103": {
+   "id": "e-103",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_SECOND_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-32",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-102"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".bio-trigger",
+    "originalId": "607c4519fc3c8d0d5eafbdaf|203503b6-3e8a-04d2-cdec-edf3c7b5ac8e",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".bio-trigger",
+     "originalId": "607c4519fc3c8d0d5eafbdaf|203503b6-3e8a-04d2-cdec-edf3c7b5ac8e",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1617469425411
+  },
+  "e-106": {
+   "id": "e-106",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "607c4519fc3c8dd55bafbda6",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607c4519fc3c8dd55bafbda6",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1618443124469
+  },
+  "e-107": {
+   "id": "e-107",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607d8aa38a8ab09a62e4e9ec",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607d8aa38a8ab09a62e4e9ec",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1618840228157
+  },
+  "e-108": {
+   "id": "e-108",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "607d8d09b5ecc19969454781",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "607d8d09b5ecc19969454781",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1618840841195
+  },
+  "e-109": {
+   "id": "e-109",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SHRINK_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "shrinkIn",
+     "autoStopEventId": "e-110"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".section-title-2",
+    "originalId": "607c4519fc3c8d81b9afbd9e|e286e11a-0416-a157-0aa8-421ba11aadb5",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".section-title-2",
+     "originalId": "607c4519fc3c8d81b9afbd9e|e286e11a-0416-a157-0aa8-421ba11aadb5",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 10,
+    "scrollOffsetUnit": "%",
+    "delay": 100,
+    "direction": null,
+    "effectIn": true
+   },
+   "createdOn": 1612744572900
+  },
+  "e-111": {
+   "id": "e-111",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "6090b5ae96dbbf78849a095f",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6090b5ae96dbbf78849a095f",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1620096430845
+  },
+  "e-112": {
+   "id": "e-112",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-33",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-113"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".open-modal-directions",
+    "originalId": "607c4519fc3c8ddcd3afbdad|1dc0b797-a6e4-d6da-f033-d364eaef3774",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".open-modal-directions",
+     "originalId": "607c4519fc3c8ddcd3afbdad|1dc0b797-a6e4-d6da-f033-d364eaef3774",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1620950921552
+  },
+  "e-114": {
+   "id": "e-114",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "609dc45b3c8c597ac0ee19eb",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "609dc45b3c8c597ac0ee19eb",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1620952155161
+  },
+  "e-115": {
+   "id": "e-115",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "609dfa3d1e09e80e7d064e09",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "609dfa3d1e09e80e7d064e09",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1620965949669
+  },
+  "e-116": {
+   "id": "e-116",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "60dea91b1b52688f3f1c2ac5",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "60dea91b1b52688f3f1c2ac5",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1625205020073
+  },
+  "e-117": {
+   "id": "e-117",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "MOUSE_CLICK",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-25",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-118"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".rm-trigger",
+    "originalId": "5f22a754-cae7-4927-2c6f-965d766d294a",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".rm-trigger",
+     "originalId": "5f22a754-cae7-4927-2c6f-965d766d294a",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1625636191396
+  },
+  "e-119": {
+   "id": "e-119",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "60e7a7f7df2702fb1e1f1416",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "60e7a7f7df2702fb1e1f1416",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1625794551581
+  },
+  "e-120": {
+   "id": "e-120",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "60e7aa282008185a8573d645",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "60e7aa282008185a8573d645",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1625795112282
+  },
+  "e-121": {
+   "id": "e-121",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "60e7aa6cb7abc10bed23442c",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "60e7aa6cb7abc10bed23442c",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1625795180550
+  },
+  "e-122": {
+   "id": "e-122",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "MOUSE_OVER",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-34",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-123"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".gallery-grid-item",
+    "originalId": "6090b5ae96dbbf78849a095f|62f87df0-2284-94b1-b6dd-c1c3c25f5d99",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".gallery-grid-item",
+     "originalId": "6090b5ae96dbbf78849a095f|62f87df0-2284-94b1-b6dd-c1c3c25f5d99",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1643775706238
+  },
+  "e-123": {
+   "id": "e-123",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "MOUSE_OUT",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "config": {
+     "delay": 0,
+     "easing": "",
+     "duration": 0,
+     "actionListId": "a-35",
+     "affectedElements": {},
+     "playInReverse": false,
+     "autoStopEventId": "e-122"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".gallery-grid-item",
+    "originalId": "6090b5ae96dbbf78849a095f|62f87df0-2284-94b1-b6dd-c1c3c25f5d99",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".gallery-grid-item",
+     "originalId": "6090b5ae96dbbf78849a095f|62f87df0-2284-94b1-b6dd-c1c3c25f5d99",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": null,
+    "scrollOffsetUnit": null,
+    "delay": null,
+    "direction": null,
+    "effectIn": null
+   },
+   "createdOn": 1643775706238
+  },
+  "e-124": {
+   "id": "e-124",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "65f45da25b92245bd17227ec",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "65f45da25b92245bd17227ec",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1710513572031
+  },
+  "e-125": {
+   "id": "e-125",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6606ccdf6c6802a31c551d44",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6606ccdf6c6802a31c551d44",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1714577792653
+  },
+  "e-126": {
+   "id": "e-126",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "660af57771d02096f3db5ae9",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "660af57771d02096f3db5ae9",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1714661045328
+  },
+  "e-127": {
+   "id": "e-127",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "6644ff6384054ef0ccd6ef54",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6644ff6384054ef0ccd6ef54",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1715799357219
+  },
+  "e-128": {
+   "id": "e-128",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6671dfaf82cc661a945858b3",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6671dfaf82cc661a945858b3",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1718738863604
+  },
+  "e-129": {
+   "id": "e-129",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723bfae030b46153b842af4",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723bfae030b46153b842af4",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035393393
+  },
+  "e-130": {
+   "id": "e-130",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723c135d35aeb42a85f24e6",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723c135d35aeb42a85f24e6",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035448388
+  },
+  "e-131": {
+   "id": "e-131",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723c1b7659341411b2523d3",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723c1b7659341411b2523d3",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035475871
+  },
+  "e-132": {
+   "id": "e-132",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723c384755d39ca7101b10e",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723c384755d39ca7101b10e",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035536448
+  },
+  "e-133": {
+   "id": "e-133",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723c1fa085e644023a3c2ed",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723c1fa085e644023a3c2ed",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035597427
+  },
+  "e-134": {
+   "id": "e-134",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723c5765a2db4ddbd2eb27a",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723c5765a2db4ddbd2eb27a",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035627240
+  },
+  "e-135": {
+   "id": "e-135",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723c4b673dde3d79048949d",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723c4b673dde3d79048949d",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035647277
+  },
+  "e-136": {
+   "id": "e-136",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6723c4001e18521ffa8c059a",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6723c4001e18521ffa8c059a",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035671150
+  },
+  "e-137": {
+   "id": "e-137",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "67647206d09690e808dd0ceb",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "67647206d09690e808dd0ceb",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035854308
+  },
+  "e-138": {
+   "id": "e-138",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "67bf68f86c2f4d6fc5630dad",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "67bf68f86c2f4d6fc5630dad",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035892742
+  },
+  "e-139": {
+   "id": "e-139",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6764730ecca9acfccd3bb9a7",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6764730ecca9acfccd3bb9a7",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035917584
+  },
+  "e-140": {
+   "id": "e-140",
+   "name": "",
+   "animationType": "custom",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "676473583f22f943e3d0d0d6",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "676473583f22f943e3d0d0d6",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1741035941448
+  },
+  "e-141": {
+   "id": "e-141",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "6847452a1e43d1b307797f5d",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "6847452a1e43d1b307797f5d",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1749501227124
+  },
+  "e-142": {
+   "id": "e-142",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "69384cd5f2e155213a962c87",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "69384cd5f2e155213a962c87",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1765297366593
+  },
+  "e-153": {
+   "id": "e-153",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInBottom",
+     "autoStopEventId": "e-190"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".section-title-wrapper-2",
+    "originalId": "654503cccd36c6c0cc00f8de|382b5fa0-3b28-f325-aec4-1bc7b858a8c1",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".section-title-wrapper-2",
+     "originalId": "654503cccd36c6c0cc00f8de|382b5fa0-3b28-f325-aec4-1bc7b858a8c1",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 10,
+    "scrollOffsetUnit": "%",
+    "delay": 200,
+    "direction": "BOTTOM",
+    "effectIn": true
+   },
+   "createdOn": 1597889394525
+  },
+  "e-190": {
+   "id": "e-190",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInBottom",
+     "autoStopEventId": "e-499"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "selector": ".section-tagline-2",
+    "originalId": "654503cccd36c6c0cc00f8de|2bf42ef2-dde0-7804-75b2-b75b49cd2a32",
+    "appliesTo": "CLASS"
+   },
+   "targets": [
+    {
+     "selector": ".section-tagline-2",
+     "originalId": "654503cccd36c6c0cc00f8de|2bf42ef2-dde0-7804-75b2-b75b49cd2a32",
+     "appliesTo": "CLASS"
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 10,
+    "scrollOffsetUnit": "%",
+    "delay": 400,
+    "direction": "BOTTOM",
+    "effectIn": true
+   },
+   "createdOn": 1597889427899
+  },
+  "e-209": {
+   "id": "e-209",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInRight",
+     "autoStopEventId": "e-206"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "69384cd5f2e155213a962c87|83281518-00ab-ded0-fafd-bebb096efcca",
+    "appliesTo": "ELEMENT",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "69384cd5f2e155213a962c87|83281518-00ab-ded0-fafd-bebb096efcca",
+     "appliesTo": "ELEMENT",
+     "styleBlockIds": []
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 10,
+    "scrollOffsetUnit": "%",
+    "delay": 200,
+    "direction": "RIGHT",
+    "effectIn": true
+   },
+   "createdOn": 1757953502132
+  },
+  "e-210": {
+   "id": "e-210",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "69385473873a16ff7a23c895",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "69385473873a16ff7a23c895",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1765299316382
+  },
+  "e-211": {
+   "id": "e-211",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInRight",
+     "autoStopEventId": "e-212"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "69384cd5f2e155213a962c87|bdedc46e-6602-4065-5782-d42c7e1746b1",
+    "appliesTo": "ELEMENT",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "69384cd5f2e155213a962c87|bdedc46e-6602-4065-5782-d42c7e1746b1",
+     "appliesTo": "ELEMENT",
+     "styleBlockIds": []
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 10,
+    "scrollOffsetUnit": "%",
+    "delay": 200,
+    "direction": "RIGHT",
+    "effectIn": true
+   },
+   "createdOn": 1765311558349
+  },
+  "e-213": {
+   "id": "e-213",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "SCROLL_INTO_VIEW",
+   "action": {
+    "id": "",
+    "actionTypeId": "SLIDE_EFFECT",
+    "instant": false,
+    "config": {
+     "actionListId": "slideInRight",
+     "autoStopEventId": "e-214"
+    }
+   },
+   "mediaQueries": [
+    "main",
+    "medium",
+    "small",
+    "tiny"
+   ],
+   "target": {
+    "id": "69384cd5f2e155213a962c87|a099ec85-41f2-99fc-6f77-a80d7170bf91",
+    "appliesTo": "ELEMENT",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "69384cd5f2e155213a962c87|a099ec85-41f2-99fc-6f77-a80d7170bf91",
+     "appliesTo": "ELEMENT",
+     "styleBlockIds": []
+    }
+   ],
+   "config": {
+    "loop": false,
+    "playInReverse": false,
+    "scrollOffsetValue": 10,
+    "scrollOffsetUnit": "%",
+    "delay": 200,
+    "direction": "RIGHT",
+    "effectIn": true
+   },
+   "createdOn": 1765311558965
+  },
+  "e-215": {
+   "id": "e-215",
+   "name": "",
+   "animationType": "preset",
+   "eventTypeId": "PAGE_SCROLL",
+   "action": {
+    "id": "",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "config": {
+     "actionListId": "a-3",
+     "affectedElements": {},
+     "duration": 0
+    }
+   },
+   "mediaQueries": [
+    "main"
+   ],
+   "target": {
+    "id": "69388954d1f2e788b873fead",
+    "appliesTo": "PAGE",
+    "styleBlockIds": []
+   },
+   "targets": [
+    {
+     "id": "69388954d1f2e788b873fead",
+     "appliesTo": "PAGE",
+     "styleBlockIds": []
+    }
+   ],
+   "config": [
+    {
+     "continuousParameterGroupId": "a-3-p",
+     "smoothing": 50,
+     "startsEntering": true,
+     "addStartOffset": false,
+     "addOffsetValue": 50,
+     "startsExiting": false,
+     "addEndOffset": false,
+     "endOffsetValue": 50
+    }
+   ],
+   "createdOn": 1765312853314
+  }
+ },
+ "actionLists": {
+  "a": {
+   "id": "a",
+   "title": "Gallery Grid Item Hover",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-n-3",
+       "actionTypeId": "TRANSFORM_ROTATE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "zValue": 0,
+        "xUnit": "DEG",
+        "yUnit": "DEG",
+        "zUnit": "deg"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-n-2",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "xValue": 1.1,
+        "yValue": 1.1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-n-4",
+       "actionTypeId": "TRANSFORM_ROTATE",
+       "config": {
+        "delay": 0,
+        "easing": "easeIn",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "zValue": -2,
+        "xUnit": "DEG",
+        "yUnit": "DEG",
+        "zUnit": "deg"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1610829348757
+  },
+  "a-2": {
+   "id": "a-2",
+   "title": "Gallery Grid Item Hover Out",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-2-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-2-n-2",
+       "actionTypeId": "TRANSFORM_ROTATE",
+       "config": {
+        "delay": 0,
+        "easing": "easeIn",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "zValue": 0,
+        "xUnit": "DEG",
+        "yUnit": "DEG",
+        "zUnit": "deg"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1610829463304
+  },
+  "a-3": {
+   "id": "a-3",
+   "title": "Navbar Animation",
+   "continuousParameterGroups": [
+    {
+     "id": "a-3-p",
+     "type": "SCROLL_PROGRESS",
+     "parameterLabel": "Scroll",
+     "continuousActionGroups": [
+      {
+       "keyframe": 0,
+       "actionItems": [
+        {
+         "id": "a-3-n-6",
+         "actionTypeId": "STYLE_BACKGROUND_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "easeIn",
+          "duration": 500,
+          "target": {
+           "selector": ".navbar",
+           "selectorGuids": [
+            "6bb74211-38f9-fc44-3d0e-0f00500b8179"
+           ]
+          },
+          "globalSwatchId": "",
+          "rValue": 0,
+          "bValue": 0,
+          "gValue": 0,
+          "aValue": 0
+         }
+        },
+        {
+         "id": "a-3-n-4",
+         "actionTypeId": "STYLE_TEXT_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "easeIn",
+          "duration": 500,
+          "target": {
+           "useEventTarget": "CHILDREN",
+           "selector": ".nav-link",
+           "selectorGuids": [
+            "62dfa70c-5c7f-1a95-480b-9a850ebc152f"
+           ]
+          },
+          "globalSwatchId": "413e1200",
+          "rValue": 255,
+          "bValue": 255,
+          "gValue": 255,
+          "aValue": 1
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 10,
+       "actionItems": [
+        {
+         "id": "a-3-n-7",
+         "actionTypeId": "STYLE_BACKGROUND_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".navbar",
+           "selectorGuids": [
+            "6bb74211-38f9-fc44-3d0e-0f00500b8179"
+           ]
+          },
+          "globalSwatchId": "",
+          "rValue": 42,
+          "bValue": 145,
+          "gValue": 58,
+          "aValue": 0.25
+         }
+        },
+        {
+         "id": "a-3-n-9",
+         "actionTypeId": "STYLE_TEXT_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "useEventTarget": "CHILDREN",
+           "selector": ".nav-link",
+           "selectorGuids": [
+            "62dfa70c-5c7f-1a95-480b-9a850ebc152f"
+           ]
+          },
+          "globalSwatchId": "413e1200",
+          "rValue": 255,
+          "bValue": 255,
+          "gValue": 255,
+          "aValue": 1
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 15,
+       "actionItems": [
+        {
+         "id": "a-3-n-8",
+         "actionTypeId": "STYLE_BACKGROUND_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".navbar",
+           "selectorGuids": [
+            "6bb74211-38f9-fc44-3d0e-0f00500b8179"
+           ]
+          },
+          "globalSwatchId": "fae5129a",
+          "rValue": 42,
+          "bValue": 145,
+          "gValue": 58,
+          "aValue": 1
+         }
+        },
+        {
+         "id": "a-3-n-5",
+         "actionTypeId": "STYLE_TEXT_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "useEventTarget": "CHILDREN",
+           "selector": ".nav-link",
+           "selectorGuids": [
+            "62dfa70c-5c7f-1a95-480b-9a850ebc152f"
+           ]
+          },
+          "globalSwatchId": "413e1200",
+          "rValue": 255,
+          "bValue": 255,
+          "gValue": 255,
+          "aValue": 1
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 90,
+       "actionItems": [
+        {
+         "id": "a-3-n-10",
+         "actionTypeId": "STYLE_OPACITY",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".footer-desktop-fixed",
+           "selectorGuids": [
+            "a14dc265-53c3-196b-8132-710b96d1794c"
+           ]
+          },
+          "value": 1,
+          "unit": ""
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 95,
+       "actionItems": [
+        {
+         "id": "a-3-n-11",
+         "actionTypeId": "STYLE_OPACITY",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".footer-desktop-fixed",
+           "selectorGuids": [
+            "a14dc265-53c3-196b-8132-710b96d1794c"
+           ]
+          },
+          "value": 0,
+          "unit": ""
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "createdOn": 1610829764832
+  },
+  "a-4": {
+   "id": "a-4",
+   "title": "Special Restrictions Expand",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-4-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "SIBLINGS",
+         "selector": ".special-notes",
+         "selectorGuids": [
+          "25748f84-d093-cd40-b7b2-5e25bbad24c9"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-4-n-2",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "SIBLINGS",
+         "selector": ".special-notes",
+         "selectorGuids": [
+          "25748f84-d093-cd40-b7b2-5e25bbad24c9"
+         ]
+        },
+        "value": "block"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1611199354560
+  },
+  "a-5": {
+   "id": "a-5",
+   "title": "Special Restrictions Close",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-5-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "SIBLINGS",
+         "selector": ".special-notes",
+         "selectorGuids": [
+          "25748f84-d093-cd40-b7b2-5e25bbad24c9"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1611199435314
+  },
+  "a-6": {
+   "id": "a-6",
+   "title": "Service Box Grow",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-6-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d"
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-6-n-2",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d"
+        },
+        "xValue": 1.05,
+        "yValue": 1.05,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1611808133543
+  },
+  "a-7": {
+   "id": "a-7",
+   "title": "Service Box Shrink",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-7-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d"
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1611808198092
+  },
+  "a-12": {
+   "id": "a-12",
+   "title": "FAQ Open",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-12-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".faq-content",
+         "selectorGuids": [
+          "33f0331e-ef07-84b6-2178-58dcf0b8b56a"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-12-n-2",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".faq-content",
+         "selectorGuids": [
+          "33f0331e-ef07-84b6-2178-58dcf0b8b56a"
+         ]
+        },
+        "value": "block"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1611879687070
+  },
+  "a-13": {
+   "id": "a-13",
+   "title": "FAQ Close",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-13-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".faq-content",
+         "selectorGuids": [
+          "33f0331e-ef07-84b6-2178-58dcf0b8b56a"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1611879722143
+  },
+  "a-36": {
+   "id": "a-36",
+   "title": "Navbar Animation 2",
+   "continuousParameterGroups": [
+    {
+     "id": "a-36-p",
+     "type": "SCROLL_PROGRESS",
+     "parameterLabel": "Scroll",
+     "continuousActionGroups": [
+      {
+       "keyframe": 0,
+       "actionItems": [
+        {
+         "id": "a-36-n",
+         "actionTypeId": "STYLE_BACKGROUND_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "easeIn",
+          "duration": 500,
+          "target": {
+           "selector": ".navbar",
+           "selectorGuids": [
+            "6bb74211-38f9-fc44-3d0e-0f00500b8179"
+           ]
+          },
+          "globalSwatchId": "",
+          "rValue": 0,
+          "bValue": 0,
+          "gValue": 0,
+          "aValue": 0
+         }
+        },
+        {
+         "id": "a-36-n-2",
+         "actionTypeId": "STYLE_TEXT_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "easeIn",
+          "duration": 500,
+          "target": {
+           "useEventTarget": "CHILDREN",
+           "selector": ".nav-link",
+           "selectorGuids": [
+            "62dfa70c-5c7f-1a95-480b-9a850ebc152f"
+           ]
+          },
+          "globalSwatchId": "413e1200",
+          "rValue": 255,
+          "bValue": 255,
+          "gValue": 255,
+          "aValue": 1
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 1,
+       "actionItems": [
+        {
+         "id": "a-36-n-3",
+         "actionTypeId": "STYLE_BACKGROUND_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".navbar",
+           "selectorGuids": [
+            "6bb74211-38f9-fc44-3d0e-0f00500b8179"
+           ]
+          },
+          "globalSwatchId": "",
+          "rValue": 42,
+          "bValue": 145,
+          "gValue": 58,
+          "aValue": 0.25
+         }
+        },
+        {
+         "id": "a-36-n-4",
+         "actionTypeId": "STYLE_TEXT_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "useEventTarget": "CHILDREN",
+           "selector": ".nav-link",
+           "selectorGuids": [
+            "62dfa70c-5c7f-1a95-480b-9a850ebc152f"
+           ]
+          },
+          "globalSwatchId": "413e1200",
+          "rValue": 255,
+          "bValue": 255,
+          "gValue": 255,
+          "aValue": 1
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 4,
+       "actionItems": [
+        {
+         "id": "a-36-n-5",
+         "actionTypeId": "STYLE_BACKGROUND_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".navbar",
+           "selectorGuids": [
+            "6bb74211-38f9-fc44-3d0e-0f00500b8179"
+           ]
+          },
+          "globalSwatchId": "fae5129a",
+          "rValue": 42,
+          "bValue": 145,
+          "gValue": 58,
+          "aValue": 1
+         }
+        },
+        {
+         "id": "a-36-n-6",
+         "actionTypeId": "STYLE_TEXT_COLOR",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "useEventTarget": "CHILDREN",
+           "selector": ".nav-link",
+           "selectorGuids": [
+            "62dfa70c-5c7f-1a95-480b-9a850ebc152f"
+           ]
+          },
+          "globalSwatchId": "413e1200",
+          "rValue": 255,
+          "bValue": 255,
+          "gValue": 255,
+          "aValue": 1
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 90,
+       "actionItems": [
+        {
+         "id": "a-36-n-7",
+         "actionTypeId": "STYLE_OPACITY",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".footer-desktop-fixed",
+           "selectorGuids": [
+            "a14dc265-53c3-196b-8132-710b96d1794c"
+           ]
+          },
+          "value": 1,
+          "unit": ""
+         }
+        }
+       ]
+      },
+      {
+       "keyframe": 95,
+       "actionItems": [
+        {
+         "id": "a-36-n-8",
+         "actionTypeId": "STYLE_OPACITY",
+         "config": {
+          "delay": 0,
+          "easing": "",
+          "duration": 500,
+          "target": {
+           "selector": ".footer-desktop-fixed",
+           "selectorGuids": [
+            "a14dc265-53c3-196b-8132-710b96d1794c"
+           ]
+          },
+          "value": 0,
+          "unit": ""
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "createdOn": 1610829764832
+  },
+  "a-14": {
+   "id": "a-14",
+   "title": "Blog Box Grow",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-14-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d"
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-14-n-2",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d"
+        },
+        "xValue": 1.05,
+        "yValue": 1.05,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1611808133543
+  },
+  "a-15": {
+   "id": "a-15",
+   "title": "Blog Item Shrik",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-15-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|f851a4d9-f07c-74af-79f3-8652599eaa3d"
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1611808198092
+  },
+  "a-16": {
+   "id": "a-16",
+   "title": "Video Arrow Hide",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-16-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".video-arrow",
+         "selectorGuids": [
+          "d4c508ee-d04e-92ea-34e3-a9650dea10fe"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1613108244576
+  },
+  "a-17": {
+   "id": "a-17",
+   "title": "Video Arrow",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-17-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf66"
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-17-n-2",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 200,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf66"
+        },
+        "xValue": 1.2,
+        "yValue": 1.2,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-17-n-3",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 200,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf66"
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-17-n-4",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": true,
+         "id": "607c4519fc3c8d81b9afbd9e|a04c0f39-b5ae-df63-bbe3-feef29caaf66"
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1613107837661
+  },
+  "a-19": {
+   "id": "a-19",
+   "title": "RM Hover",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-19-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-options-image",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3c5"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-19-n-2",
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3cb"
+         ]
+        },
+        "xValue": 40,
+        "yValue": 48,
+        "xUnit": "px",
+        "yUnit": "px",
+        "zUnit": "PX"
+       }
+      },
+      {
+       "id": "a-19-n-3",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3cb"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-19-n-4",
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d4"
+         ]
+        },
+        "yValue": 48,
+        "xUnit": "PX",
+        "yUnit": "px",
+        "zUnit": "PX"
+       }
+      },
+      {
+       "id": "a-19-n-5",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d4"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-19-n-6",
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3dd"
+         ]
+        },
+        "xValue": -32,
+        "yValue": 48,
+        "xUnit": "px",
+        "yUnit": "px",
+        "zUnit": "PX"
+       }
+      },
+      {
+       "id": "a-19-n-7",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3dd"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-19-n-8",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "easeInOut",
+        "duration": 100,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-options-image",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3c5"
+         ]
+        },
+        "xValue": 1.1,
+        "yValue": 1.1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-19-n-9",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3cb"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-19-n-10",
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 100,
+        "easing": "easeInOut",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3cb"
+         ]
+        },
+        "xValue": 0,
+        "yValue": 0,
+        "xUnit": "px",
+        "yUnit": "px",
+        "zUnit": "PX"
+       }
+      },
+      {
+       "id": "a-19-n-11",
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 100,
+        "easing": "easeInOut",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d4"
+         ]
+        },
+        "xValue": 0,
+        "yValue": 0,
+        "xUnit": "px",
+        "yUnit": "px",
+        "zUnit": "PX"
+       }
+      },
+      {
+       "id": "a-19-n-12",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 100,
+        "easing": "easeInOut",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d4"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-19-n-13",
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 100,
+        "easing": "easeInOut",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3dd"
+         ]
+        },
+        "xValue": 0,
+        "yValue": 0,
+        "xUnit": "px",
+        "yUnit": "px",
+        "zUnit": "PX"
+       }
+      },
+      {
+       "id": "a-19-n-14",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 100,
+        "easing": "easeInOut",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3dd"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1613712045659
+  },
+  "a-23": {
+   "id": "a-23",
+   "title": "RM Social Hover",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-23-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-social-icon-wrapper",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d1"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-23-n-2",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "easeInOut",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-social-icon-wrapper",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d1"
+         ]
+        },
+        "xValue": 1.1,
+        "yValue": 1.1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1613715264249
+  },
+  "a-18": {
+   "id": "a-18",
+   "title": "RM close",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-18-n",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-wrapper.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d5",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e0"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-18-n-2",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-wrapper.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d5",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e0"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-18-n-3",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-wrapper.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d5",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e0"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-18-n-4",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": "flex"
+       }
+      },
+      {
+       "id": "a-18-n-5",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-18-n-6",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-content._2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e7"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-18-n-7",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-content._2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e7"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-18-n-8",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-content._3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3eb"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-18-n-9",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-content._3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3eb"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-18-n-10",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-modal.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3de",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3ea"
+         ]
+        },
+        "xValue": 0.8,
+        "yValue": 0.8,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-18-n-11",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "SIBLINGS",
+         "selector": ".rm-pet.happy",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e3"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-18-n-12",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "SIBLINGS",
+         "selector": ".rm-pet.sad",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e6"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-18-n-13",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "SIBLINGS",
+         "selector": ".rm-pet.neutral",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e2"
+         ]
+        },
+        "value": "inline-block"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1613712788315
+  },
+  "a-24": {
+   "id": "a-24",
+   "title": "RM Social Hover Out",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-24-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "easeInOut",
+        "duration": 200,
+        "target": {
+         "selector": ".rm-social-icon-wrapper",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d1"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1613720197318
+  },
+  "a-22": {
+   "id": "a-22",
+   "title": "RM Dislike",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-22-n",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-22-n-2",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": "flex"
+       }
+      },
+      {
+       "id": "a-22-n-3",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-content._3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3eb"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-22-n-4",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-content._3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3eb"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-22-n-5",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.neutral",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e2"
+         ]
+        },
+        "value": "inline-block"
+       }
+      },
+      {
+       "id": "a-22-n-6",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.sad",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e6"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-22-n-7",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-22-n-8",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-22-n-9",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-content._3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3eb"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-22-n-10",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 200,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-content._3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3eb"
+         ]
+        },
+        "value": "flex"
+       }
+      },
+      {
+       "id": "a-22-n-11",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 200,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.neutral",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e2"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-22-n-12",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 200,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.sad",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e6"
+         ]
+        },
+        "value": "inline-block"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1613715486136
+  },
+  "a-21": {
+   "id": "a-21",
+   "title": "RM Like Select",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-21-n",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-21-n-2",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": "flex"
+       }
+      },
+      {
+       "id": "a-21-n-3",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-content._2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e7"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-21-n-4",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-content._2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e7"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-21-n-5",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.neutral",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e2"
+         ]
+        },
+        "value": "inline-block"
+       }
+      },
+      {
+       "id": "a-21-n-6",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.happy",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e3"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-21-n-7",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 200,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-21-n-8",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "PARENT",
+         "selector": ".rm-content._1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e8"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-21-n-9",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-content._2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e7"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-21-n-10",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 200,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-content._2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d0",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e7"
+         ]
+        },
+        "value": "flex"
+       }
+      },
+      {
+       "id": "a-21-n-11",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 200,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.neutral",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e2"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-21-n-12",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 200,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-pet.happy",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d9",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e3"
+         ]
+        },
+        "value": "inline-block"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1613715486136
+  },
+  "a-20": {
+   "id": "a-20",
+   "title": "RM Hover Out",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-20-n",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "easeInOut",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-1",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3cb"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-20-n-2",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "easeInOut",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-2",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d4"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-20-n-3",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "easeInOut",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-option-deco-3",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3dd"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-20-n-4",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".rm-options-image",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3c5"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1613712652437
+  },
+  "a-28": {
+   "id": "a-28",
+   "title": "Close Modal General",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-28-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".modal-wrapper",
+         "selectorGuids": [
+          "1f91c28c-a4e0-20e9-b54f-79e4358323ef"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1617335999574
+  },
+  "a-27": {
+   "id": "a-27",
+   "title": "Open Modal Covid",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-27-n-3",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".modal-wrapper.covid-modal",
+         "selectorGuids": [
+          "1f91c28c-a4e0-20e9-b54f-79e4358323ef",
+          "1f91c28c-a4e0-20e9-b54f-79e4358323f7"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-27-n-4",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".modal-wrapper.covid-modal",
+         "selectorGuids": [
+          "1f91c28c-a4e0-20e9-b54f-79e4358323ef",
+          "1f91c28c-a4e0-20e9-b54f-79e4358323f7"
+         ]
+        },
+        "value": "flex"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1617335914444
+  },
+  "a-29": {
+   "id": "a-29",
+   "title": "Gallery Box Hover Effect",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-29-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-image-box-hover",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443713"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-29-n-2",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-image-box-hover",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443713"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-29-n-3",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-image",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443715"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-29-n-4",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "easeIn",
+        "duration": 100,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-image-box-hover",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443713"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-29-n-5",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-image-box-hover",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443713"
+         ]
+        },
+        "value": "flex"
+       }
+      },
+      {
+       "id": "a-29-n-6",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-image",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443715"
+         ]
+        },
+        "xValue": 1.2,
+        "yValue": 1.2,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1596601967361
+  },
+  "a-30": {
+   "id": "a-30",
+   "title": "Gallery Box Hover Out Effect",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-30-n",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".gallery-image-box-hover",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443713"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-30-n-2",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 100,
+        "target": {
+         "selector": ".gallery-image-box-hover",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443713"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-30-n-3",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".gallery-image-box-hover",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443713"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-30-n-4",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-image",
+         "selectorGuids": [
+          "a993c240-62c9-b735-935e-beeee5443715"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1596602048439
+  },
+  "a-31": {
+   "id": "a-31",
+   "title": "Bio More",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-31-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-content",
+         "selectorGuids": [
+          "a4d66511-b990-3a50-8b83-e86d2e16d17b"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-31-n-2",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-less",
+         "selectorGuids": [
+          "b01b0b8b-93f8-a77c-3fdf-648ef762e09d"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-31-n-3",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-more",
+         "selectorGuids": [
+          "459796c8-1811-46e0-0596-5f1fc8bfe343"
+         ]
+        },
+        "value": "block"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-31-n-4",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-content",
+         "selectorGuids": [
+          "a4d66511-b990-3a50-8b83-e86d2e16d17b"
+         ]
+        },
+        "value": "block"
+       }
+      },
+      {
+       "id": "a-31-n-5",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-less",
+         "selectorGuids": [
+          "b01b0b8b-93f8-a77c-3fdf-648ef762e09d"
+         ]
+        },
+        "value": "block"
+       }
+      },
+      {
+       "id": "a-31-n-6",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-more",
+         "selectorGuids": [
+          "459796c8-1811-46e0-0596-5f1fc8bfe343"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1617469433277
+  },
+  "a-32": {
+   "id": "a-32",
+   "title": "Bio Less",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-32-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-content",
+         "selectorGuids": [
+          "a4d66511-b990-3a50-8b83-e86d2e16d17b"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-32-n-2",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-less",
+         "selectorGuids": [
+          "b01b0b8b-93f8-a77c-3fdf-648ef762e09d"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-32-n-3",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".bio-more",
+         "selectorGuids": [
+          "459796c8-1811-46e0-0596-5f1fc8bfe343"
+         ]
+        },
+        "value": "block"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1617469865297
+  },
+  "a-33": {
+   "id": "a-33",
+   "title": "Open Modal Directions",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-33-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".modal-wrapper.directions-modal",
+         "selectorGuids": [
+          "1f91c28c-a4e0-20e9-b54f-79e4358323ef",
+          "965dd7a6-0624-dc67-a8cd-cbf52dedff77"
+         ]
+        },
+        "value": "none"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-33-n-2",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".modal-wrapper.directions-modal",
+         "selectorGuids": [
+          "1f91c28c-a4e0-20e9-b54f-79e4358323ef",
+          "965dd7a6-0624-dc67-a8cd-cbf52dedff77"
+         ]
+        },
+        "value": "flex"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1617335914444
+  },
+  "a-25": {
+   "id": "a-25",
+   "title": "RM Open",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-25-n",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-wrapper.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d5",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e0"
+         ]
+        },
+        "value": "none"
+       }
+      },
+      {
+       "id": "a-25-n-2",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-wrapper.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d5",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e0"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-25-n-3",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-modal.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3de",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3ea"
+         ]
+        },
+        "value": 0,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-25-n-4",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-modal.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3de",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3ea"
+         ]
+        },
+        "xValue": 0.8,
+        "yValue": 0.8,
+        "locked": true
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-25-n-5",
+       "actionTypeId": "GENERAL_DISPLAY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "selector": ".rm-wrapper.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d5",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e0"
+         ]
+        },
+        "value": "flex"
+       }
+      },
+      {
+       "id": "a-25-n-6",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "selector": ".rm-wrapper.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3d5",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3e0"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-25-n-7",
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "easeInOut",
+        "duration": 250,
+        "target": {
+         "selector": ".rm-modal.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3de",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3ea"
+         ]
+        },
+        "value": 1,
+        "unit": ""
+       }
+      },
+      {
+       "id": "a-25-n-8",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 200,
+        "easing": "",
+        "duration": 250,
+        "target": {
+         "selector": ".rm-modal.main",
+         "selectorGuids": [
+          "d146db80-dbd8-f2d0-215f-dc0c330af3de",
+          "d146db80-dbd8-f2d0-215f-dc0c330af3ea"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1613713076577
+  },
+  "a-34": {
+   "id": "a-34",
+   "title": "Gallery Grid Item Hover 2",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-34-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-34-n-2",
+       "actionTypeId": "TRANSFORM_ROTATE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "zValue": 0,
+        "xUnit": "DEG",
+        "yUnit": "DEG",
+        "zUnit": "deg"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "id": "a-34-n-3",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "xValue": 1.1,
+        "yValue": 1.1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-34-n-4",
+       "actionTypeId": "TRANSFORM_ROTATE",
+       "config": {
+        "delay": 0,
+        "easing": "easeIn",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "zValue": -2,
+        "xUnit": "DEG",
+        "yUnit": "DEG",
+        "zUnit": "deg"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": true,
+   "createdOn": 1610829348757
+  },
+  "a-35": {
+   "id": "a-35",
+   "title": "Gallery Grid Item Hover Out 2",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "id": "a-35-n",
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "xValue": 1,
+        "yValue": 1,
+        "locked": true
+       }
+      },
+      {
+       "id": "a-35-n-2",
+       "actionTypeId": "TRANSFORM_ROTATE",
+       "config": {
+        "delay": 0,
+        "easing": "easeIn",
+        "duration": 500,
+        "target": {
+         "useEventTarget": "CHILDREN",
+         "selector": ".gallery-grid-image",
+         "selectorGuids": [
+          "b3835a75-a4b4-edbb-676a-0c8feabdb2d9"
+         ]
+        },
+        "zValue": 0,
+        "xUnit": "DEG",
+        "yUnit": "DEG",
+        "zUnit": "deg"
+       }
+      }
+     ]
+    }
+   ],
+   "useFirstGroupAsInitialState": false,
+   "createdOn": 1610829463304
+  },
+  "pluginLottie": {
+   "id": "pluginLottie",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "PLUGIN_LOTTIE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "PLUGIN_LOTTIE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": "auto",
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 100
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "pluginLottieReverse": {
+   "id": "pluginLottieReverse",
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "PLUGIN_LOTTIE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 100
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "PLUGIN_LOTTIE",
+       "config": {
+        "delay": 0,
+        "easing": "",
+        "duration": "auto",
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "slideInLeft": {
+   "id": "slideInLeft",
+   "useFirstGroupAsInitialState": true,
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": -100,
+        "yValue": 0,
+        "xUnit": "PX",
+        "yUnit": "PX",
+        "zUnit": "PX"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 1
+       }
+      },
+      {
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 0,
+        "yValue": 0,
+        "xUnit": "PX",
+        "yUnit": "PX",
+        "zUnit": "PX"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "slideInRight": {
+   "id": "slideInRight",
+   "useFirstGroupAsInitialState": true,
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 100,
+        "yValue": 0,
+        "xUnit": "PX",
+        "yUnit": "PX",
+        "zUnit": "PX"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 1
+       }
+      },
+      {
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 0,
+        "yValue": 0,
+        "xUnit": "PX",
+        "yUnit": "PX",
+        "zUnit": "PX"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "slideInBottom": {
+   "id": "slideInBottom",
+   "useFirstGroupAsInitialState": true,
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 0,
+        "yValue": 100,
+        "xUnit": "PX",
+        "yUnit": "PX",
+        "zUnit": "PX"
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_MOVE",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 0,
+        "yValue": 0,
+        "xUnit": "PX",
+        "yUnit": "PX",
+        "zUnit": "PX"
+       }
+      },
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "growIn": {
+   "id": "growIn",
+   "useFirstGroupAsInitialState": true,
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 0.7500000000000001,
+        "yValue": 0.7500000000000001
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 1,
+        "yValue": 1
+       }
+      },
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "fadeIn": {
+   "id": "fadeIn",
+   "useFirstGroupAsInitialState": true,
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "shrinkIn": {
+   "id": "shrinkIn",
+   "useFirstGroupAsInitialState": true,
+   "actionItemGroups": [
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "duration": 0,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 1.25,
+        "yValue": 1.25
+       }
+      }
+     ]
+    },
+    {
+     "actionItems": [
+      {
+       "actionTypeId": "TRANSFORM_SCALE",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "xValue": 1,
+        "yValue": 1
+       }
+      },
+      {
+       "actionTypeId": "STYLE_OPACITY",
+       "config": {
+        "delay": 0,
+        "easing": "outQuart",
+        "duration": 1000,
+        "target": {
+         "id": "N/A",
+         "appliesTo": "TRIGGER_ELEMENT",
+         "useEventTarget": true
+        },
+        "value": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "site": {
+  "mediaQueries": [
+   {
+    "key": "main",
+    "min": 992,
+    "max": 10000
+   },
+   {
+    "key": "medium",
+    "min": 768,
+    "max": 991
+   },
+   {
+    "key": "small",
+    "min": 480,
+    "max": 767
+   },
+   {
+    "key": "tiny",
+    "min": 0,
+    "max": 479
+   }
+  ]
+ }
+}

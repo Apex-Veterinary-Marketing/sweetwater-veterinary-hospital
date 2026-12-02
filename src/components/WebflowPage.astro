@@ -1,0 +1,29 @@
+---
+// Renders one ported Webflow page (src/webflow/pages/*.html) with its exact live title and description.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getWebflowPage, prepare } from "../lib/webflow";
+import { getSiteInfo } from "../lib/data/site";
+
+interface Props { route: string; noindex?: boolean }
+const { route, noindex } = Astro.props;
+const { meta, html } = getWebflowPage(route);
+const site = await getSiteInfo();
+// content Webflow places after the footer (homepage scheduled popup) goes to the layout's after-footer slot
+const [mainHtml, afterFooter = ""] = prepare(html, site, Astro.url.pathname).split("<!--WF:AFTER-FOOTER-->");
+---
+
+<BaseLayout
+  title={meta.title}
+  titleTemplate="full"
+  description={meta.description}
+  wfPageId={meta.pageId}
+  headStyles={meta.headStyles}
+  pageCss={meta.pageCss}
+  chromeless={meta.chromeless}
+  footer={meta.footer}
+  noindex={noindex}
+  breadcrumb={route === "/" ? false : undefined}
+>
+  <Fragment set:html={mainHtml} />
+  {afterFooter && <Fragment slot="after-footer" set:html={afterFooter} />}
+</BaseLayout>

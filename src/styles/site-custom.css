@@ -1,0 +1,53 @@
+/* Site-wide custom code from the Webflow project settings (head code), ported as-is (same rule order), sweetwatervet.com.
+   Values that the token contract treats as literals (colors, timings) are not used here. */
+
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-smooth: always;
+}
+
+/* Custom bullets: alternating paw icons */
+.page-rt ul, .services-rich-text ul {
+  padding-left: .5em;
+  list-style: none;
+}
+.page-rt ul li, .services-rich-text ul li {
+  position: relative;
+  padding-left: 2em;
+  list-style: none;
+  vertical-align: top;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+.page-rt ul li:before, .services-rich-text ul li:before {
+  content: url('/images/site/607e25dacd642571a25442c9_icon-paw.svg');
+  position: absolute;
+  top: -0.375em;
+  bottom: auto;
+  left: 0;
+  right: auto;
+  font-weight: bold;
+  font-size: 2em;
+  width: .6em;
+}
+.page-rt ul li:nth-child(odd)::before, .services-rich-text ul li:nth-child(odd)::before {
+  content: url('/images/site/607e25daa71217241d1852c3_icon-paw2.svg');
+}
+
+/* Homepage navbar: logo hidden until the bar slides in on scroll (BaseLayout toggles .slide-in past 260px) */
+@media screen and (min-width: 992px) {
+  .home-page .navbar-flex .brand { display: none; }
+  .home-page .navbar-flex { font-size: 1.25em; }
+  .home-page .navbar-flex.slide-in .brand { display: block; }
+  .home-page .navbar-flex.slide-in { font-size: 1.1em; }
+}
+
+/* Webflow badge */
+.w-webflow-badge {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Astro renders <main> around each page's sections; keep it out of the layout. */
+main#main-content { display: contents; }

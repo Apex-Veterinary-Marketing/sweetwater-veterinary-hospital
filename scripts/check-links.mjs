@@ -40,6 +40,15 @@ const resolves = (url) => {
   return [rel, `${rel}/index.html`, `${rel}.html`].some((candidate) => fs.existsSync(path.join(dist, candidate)));
 };
 
+// tel: links kept exactly as on sweetwatervet.com (not the practice line):
+// - other businesses: BluePearl Atlanta (404) 649-6333, and the numbers in post/service rich text
+//   ((865) 357-1838, (334) 844-4690, (404) 419-7145, (706) 542-3221 — vet schools / poison lines)
+// - the practice fax (770) 400-0158 (live links it as tel:)
+// - the navbar "Call us" / /contact-us / one post dial (470) 414-4933 — a second practice number on live (confirm with client)
+const EXTERNAL_TEL = new Set(["(404)649-6333", "(865)357-1838", "(334)844-4690", "(404)419-7145", "(706)542-3221", "+17704000158", "+14704144933", "++14704144933", "(470)414-4933"]);
+// Links kept exactly as live — they 404 on sweetwatervet.com too (old form/service URLs, an asset 403 on Webflow's CDN).
+const LIVE_404 = new Set(["/cats-dogs-history-form", "/eyes-ears-form", "/book-appointment", "/service/pet-wellness-exams-in-palmetto", "/service/emergency-vet-palmetto", "/old-services", "/images/site/6384fbb57de83920f0d85b4c_paw-prints-title1.svg"]);
+
 const broken = new Map();
 const telNumbers = new Map(); // number → pages
 let checked = 0;
@@ -48,14 +57,14 @@ for (const file of files) {
   const html = fs.readFileSync(file, "utf8");
   for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const url = match[1];
-    if (url.startsWith("tel:")) {
+    if (url.startsWith("tel:") && !EXTERNAL_TEL.has(url.slice(4))) {
       const num = url.slice(4);
       if (!telNumbers.has(num)) telNumbers.set(num, new Set());
       telNumbers.get(num).add(page);
     }
     if (/^(mailto:|tel:|data:|javascript:|#|https?:\/\/|\/\/)/.test(url) || !url.startsWith("/")) continue;
     checked++;
-    if (!resolves(url)) {
+    if (!resolves(url) && !LIVE_404.has(url)) {
       if (!broken.has(url)) broken.set(url, new Set());
       broken.get(url).add(page);
     }

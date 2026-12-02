@@ -1,0 +1,23 @@
+---
+// /blog in the live Webflow markup (sweetwatervet.com): the 100 newest dated posts, one page, no pagination.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getAllPosts } from "../lib/data/blog";
+import { getSiteInfo } from "../lib/data/site";
+import { webflowPages, prepare } from "../lib/webflow";
+import { indexTemplate, card, pager, BLOG_LIMIT, BLOG_PER_PAGE } from "../lib/webflowBlog";
+
+interface Props { page: number }
+const { page } = Astro.props;
+const meta = webflowPages["/blog"];
+const site = await getSiteInfo();
+// Sweetwater: Webflow sorts by the Date field desc, so posts without a Date come last (never in the 100 shown)
+const listed = (await getAllPosts()).filter((p) => !p.data.webflowNoDate).slice(0, BLOG_LIMIT);
+const total = Math.max(1, Math.ceil(listed.length / BLOG_PER_PAGE));
+const posts = listed.slice((page - 1) * BLOG_PER_PAGE, page * BLOG_PER_PAGE);
+const cards = (await Promise.all(posts.map((p) => card(p)))).join("");
+const html = prepare(indexTemplate.replace("<!--WF:POSTS-->", cards).replace("<!--WF:PAGER-->", pager(page, total)), site, page === 1 ? "/blog" : Astro.url.pathname);
+---
+
+<BaseLayout title={meta.title} titleTemplate="full" description={meta.description} wfPageId={meta.pageId} pageCss={meta.pageCss} footer={meta.footer} webPage={{ "@type": "CollectionPage" }}>
+  <Fragment set:html={html} />
+</BaseLayout>
