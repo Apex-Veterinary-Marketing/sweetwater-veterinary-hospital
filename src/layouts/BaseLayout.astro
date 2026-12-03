@@ -173,6 +173,8 @@ const graph = normalizeIds(
         if (embed && embed.querySelector("script[src*='veteos.com']")) return;
         // Urbana: the CareCredit (Synchrony) widget script declares a const and already ran at parse; a second run throws
         if (!old.src && old.textContent.indexOf("_syfSpyInit") >= 0) return;
+        // /cherry-payments' own Cherry loader already ran at parse; a second run loaded widget.js 3× (live: 2×) — QA 2026-12-03
+        if (!old.src && old.textContent.indexOf("withcherry.com/widgets/widget.js") >= 0) return;
         var s = document.createElement("script");
         for (var i = 0; i < old.attributes.length; i++) s.setAttribute(old.attributes[i].name, old.attributes[i].value);
         if (s.src && s.src.indexOf("//") === 0) s.src = "https:" + s.src;

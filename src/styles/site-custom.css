@@ -51,3 +51,32 @@ html {
 
 /* Astro renders <main> around each page's sections; keep it out of the layout. */
 main#main-content { display: contents; }
+
+/* QA 2026-12-03 (no-overlap rule, same as HVSE/EMC): Cherry's floating "Pay over time" sat on the How'd We Do popup,
+   the gallery lightbox and the open mobile menu; UserWay sat on the popup on short phones → hide while open. */
+body:has(.rm-wrapper[style*="display: flex"]) [class*="floatingEstimator-floatingContainer"],
+body:has(.w-lightbox-backdrop) [class*="floatingEstimator-floatingContainer"],
+body:has(.w-nav-button.w--open) [class*="floatingEstimator-floatingContainer"],
+body:has(.w-nav-overlay[style*="display: block"]) [class*="floatingEstimator-floatingContainer"],
+body:has(.rm-wrapper[style*="display: flex"]) .userway_buttons_wrapper { display: none !important; }
+
+/* How'd We Do popup never taller than the screen (QA checklist): after Dislike the GF form made the modal taller
+   than 600px screens, so the close X went off-screen. Cap the modal in vh and scroll its content. */
+.rm-wrapper .rm-modal-wrapper {
+  min-height: min(400px, calc(100vh - 14em));
+  max-height: calc(100vh - 14em);
+  max-height: calc(100dvh - 14em);
+  align-items: flex-start;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.rm-wrapper .rm-modal-wrapper > .rm-content { margin-top: auto; margin-bottom: auto; }
+@media screen and (max-width: 479px) {
+  .rm-wrapper .rm-modal-wrapper {
+    min-height: 0;
+    max-height: min(80vh, calc(100vh - 8em));
+    max-height: min(80dvh, calc(100dvh - 8em));
+  }
+}
